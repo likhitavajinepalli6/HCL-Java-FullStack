@@ -16,9 +16,9 @@ public class Main {
 
         // 2. Store student ID and name using Map.of()
         Map<Integer, String> students = Map.of(
-            101, "Raghu",
-            102, "Doom",
-            103, "   Kalyan   ",
+            101, "Likhita",
+            102, "Karunya",
+            103, "   Lasya   ",
             104, "   "
         );
 
