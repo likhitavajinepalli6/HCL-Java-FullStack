@@ -18,7 +18,7 @@ public class Main {
         Map<Integer, String> students = Map.of(
             101, "Likhita",
             102, "Karunya",
-            103, "   Lasya   ",
+            103, "Lasya",
             104, "   "
         );
 
